@@ -1,0 +1,64 @@
+{
+  "Images": [
+    ".png",
+    ".jpg",
+    ".jpeg",
+    ".gif",
+    ".bmp",
+    ".webp",
+    ".svg"
+  ],
+  "Documents": [
+    ".pdf",
+    ".doc",
+    ".docx",
+    ".txt",
+    ".rtf",
+    ".md",
+    ".odt"
+  ],
+  "Spreadsheets": [
+    ".csv",
+    ".xls",
+    ".xlsx",
+    ".ods"
+  ],
+  "Presentations": [
+    ".ppt",
+    ".pptx",
+    ".odp"
+  ],
+  "Audio": [
+    ".mp3",
+    ".wav",
+    ".aac",
+    ".flac",
+    ".ogg"
+  ],
+  "Video": [
+    ".mp4",
+    ".mov",
+    ".avi",
+    ".mkv",
+    ".webm"
+  ],
+  "Archives": [
+    ".zip",
+    ".tar",
+    ".gz",
+    ".bz2",
+    ".7z",
+    ".rar"
+  ],
+  "Code": [
+    ".py",
+    ".js",
+    ".ts",
+    ".html",
+    ".css",
+    ".java",
+    ".c",
+    ".cpp",
+    ".json"
+  ]
+}
